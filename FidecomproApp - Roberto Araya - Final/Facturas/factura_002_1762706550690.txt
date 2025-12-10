@@ -1,0 +1,17 @@
+Fidecompro - Facturación
+Factura No: 002
+Fecha: 2025-11-09 10:42
+
+Cliente:
+  ID: 101
+  Nombre: Ana Pérez
+  Dirección: San José
+  Teléfono: 8888-8888
+  Email: ana@example.com
+
+Detalle:
+Código       Producto                    Cant.     Precio     Subtotal
+----------------------------------------------------------------------
+P001         Arroz 1kg                       1    1200,00      1200,00
+----------------------------------------------------------------------
+TOTAL (CRC):                                          1200,00
